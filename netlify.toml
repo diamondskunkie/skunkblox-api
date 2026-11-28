@@ -3,8 +3,8 @@ functions = "netlify/functions"
 
 [[redirects]]
 from = "/"
-to = "/hehe"
-status = 200
+to = "https://github.com/diamondskunkie/skunkblox-api"
+status = 301
 force = false
 
 [[redirects]]
